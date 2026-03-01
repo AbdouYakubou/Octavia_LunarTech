@@ -83,11 +83,11 @@ octavia-evaluator/
 
 octavia-evaluator/
 ├── data/
-├── source.txt
-├── translation.txt
+│ ├── source.txt
+│ └── translation.txt
 ├── evaluator/
-├── metrics.py
-├── evaluator.py
+│ ├── metrics.py
+│ └── evaluator.py
 ├── report.py
 ├── config.json
 ├── main.py
