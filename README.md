@@ -79,16 +79,16 @@ Otherwise:
 
 # Project Structure
 octavia-evaluator/
-|
+## Project Structure
+
+octavia-evaluator/
 ├── data/
-│   ├── source.txt
-│   └── translation.txt
-│
+├── source.txt
+├── translation.txt
 ├── evaluator/
-│   ├── metrics.py
-│   ├── evaluator.py
-│   └── report.py
-│
+├── metrics.py
+├── evaluator.py
+├── report.py
 ├── config.json
 ├── main.py
 ├── requirements.txt
