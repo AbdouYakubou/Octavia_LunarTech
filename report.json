@@ -1,0 +1,8 @@
+{
+    "segments": 10,
+    "average_length_ratio": 0.8653694351639464,
+    "violation_count": 2,
+    "violation_percentage": 20.0,
+    "average_bleu": 0.7650936974296835,
+    "final_decision": "PASS"
+}
